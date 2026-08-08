@@ -14,7 +14,6 @@ Research & engineering — medical imaging, computer vision, climate intelligenc
 
 ## Featured work
 
-- **[MyPortfolio](https://github.com/kalkidantad/MyPortfolio)** — Academic site (Hugo + GitHub Pages): research, education, experience, and projects
 - Explore more on my [GitHub profile](https://github.com/kalkidantad)?tab=repositories
 
 ## Currently
