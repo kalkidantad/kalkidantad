@@ -8,7 +8,7 @@ Research & engineering — medical imaging, computer vision, climate intelligenc
 |---|---|
 | **Portfolio** | [kalkidantad.github.io/MyPortfolio](https://kalkidantad.github.io/MyPortfolio/) |
 | **Focus** | Medical imaging · Computer vision · Climate intelligence · Interpretability |
-| **Affiliation** | American College of Technology |
+| **Institution** | American College of Technology |
 | **Writing** | [Substack](https://substack.com/@kalkidantadesse7) |
 | **Connect** | [LinkedIn](https://www.linkedin.com/in/kt-in/) · [Email](mailto:kalkidantadns1@gmail.com) |
 
